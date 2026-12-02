@@ -11,3 +11,4 @@ Repositório da disciplina de CN, com atividades desenvolvidas e aplicações do
 
 ## Avisos
 - A tarefa 'atividade1811.pdf' tem um link que aponta para um arquivo, porém para facilitar a visualização e noção temporal, mudei o nome para o formato atual, com isso, o link ficou sem destino, o destino correto é [atividade1811.ipynb](https://github.com/sampaio-arthh/Calculo-Numerico/blob/main/atividade1811.ipynb)
+- A tarefa 'Atividade interpolação - Turma noite' tem um link no classroom que aponta para um arquivo, porém para facilitar a visualização e noção temporal, mudei o nome para o formato atual, com isso, o link ficou sem destino, o destino correto é [atividade1811.ipynb](https://github.com/sampaio-arthh/Calculo-Numerico/blob/main/atividade1811.ipynb)
