@@ -1,5 +1,6 @@
 # Cálculo Numérico
-Repositório da disciplina de CN, com atividades desenvolvidas e aplicações do conteúdo
+Repositório da disciplina de CN, com atividades desenvolvidas e aplicações do conteúdo.
+***Repositório movido para https://github.com/sampaio-arthh/CalculoNumericoEntrega/tree/main, mantendo esse de pé pois tem os links no classroom ainda***
 
 ## Ferramentas e linguagens utilizadas:
 ![Google Colab](https://img.shields.io/badge/Google%20Colab-F9AB00?logo=googlecolab&logoColor=fff)
